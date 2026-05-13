@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Salon </title>
+</head>
+
+<body>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #fffaf7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            color: #f7c873;
+            font-size: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #f7c873;
+        }
+
+        .hero {
+            height: 100vh;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=1200') center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero-content h2 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #f7c873;
+            color: #111;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #e6b65d;
+        }
+
+        section {
+            padding: 80px 60px;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 50px;
+            color: #b57b1f;
+        }
+
+        .services-container,
+        .gallery-container,
+        .offers-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .price {
+            color: #b57b1f;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .booking-form,
+        .contact-box {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        form input,
+        form select,
+        form textarea {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        form button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            background: #111;
+            color: white;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        form button:hover {
+            background: #b57b1f;
+        }
+
+        .story {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .offer {
+            background: #111;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .offer h3 {
+            color: #f7c873;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width:768px) {
+
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 15px;
+            }
+
+            .hero-content h2 {
+                font-size: 40px;
+            }
+
+            section {
+                padding: 60px 20px;
+            }
+
+        }
+    </style>
+    </head>
+
+    <body>
+
+        <!-- HEADER -->
+        <header>
+            <h1>Luxury Salon</h1>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#booking">Book</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#offers">Offers</a>
+                <a href="#stories">Stories</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <!-- HOME -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h2>Beauty Meets Perfection</h2>
+
+                <p>
+                    Professional salon services for hair, beauty,
+                    skincare, and styling.
+                </p>
+
+                <a href="#booking" class="btn">Book Appointment</a>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services">
+
+            <h2 class="title">Our Services</h2>
+
+            <div class="services-container">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?q=80&w=1200">
+
+                    <div class="card-content">
+                        <h3>Haircut</h3>
+                        <p>Professional haircut and modern styling.</p>
+                        <p class="price">$25</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200">
+
+                    <div class="card-content">
+                        <h3>Facial Treatment</h3>
+                        <p>Deep cleansing and glowing skin treatment.</p>
+                        <p class="price">$40</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1200">
+
+                    <div class="card-content">
+                        <h3>Hair Styling</h3>
+                        <p>Elegant hairstyles for all occasions.</p>
+                        <p class="price">$35</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BOOK APPOINTMENT -->
+        <section id="booking">
+
+            <h2 class="title">Book Appointment</h2>
+
+            <div class="booking-form">
+
+                <form id="appointmentForm">
+
+                    <input type="text" placeholder="Full Name" required>
+
+                    <input type="email" placeholder="Email Address" required>
+
+                    <input type="tel" placeholder="Phone Number" required>
+
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option>Haircut</option>
+                        <option>Facial</option>
+                        <option>Hair Styling</option>
+                    </select>
+
+                    <input type="date" required>
+
+                    <input type="time" required>
+
+                    <textarea rows="5" placeholder="Additional Notes"></textarea>
+
+                    <button type="submit">Submit Booking</button>
+
+                </form>
+
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section id="gallery">
+
+            <h2 class="title">Salon Gallery</h2>
+
+            <div class="gallery-container">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=1200">
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1200">
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?q=80&w=1200">
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?q=80&w=1200">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- OFFERS -->
+        <section id="offers">
+
+            <h2 class="title">Offers & Packages</h2>
+
+            <div class="offers-container">
+
+                <div class="offer">
+                    <h3>Summer Glow Package</h3>
+                    <p>Haircut + Facial + Styling</p>
+                    <h2>30% OFF</h2>
+                </div>
+
+                <div class="offer">
+                    <h3>Bridal Beauty Deal</h3>
+                    <p>Complete bridal makeover package.</p>
+                    <h2>Special Discount</h2>
+                </div>
+
+                <div class="offer">
+                    <h3>Student Discount</h3>
+                    <p>Get stylish looks with affordable pricing.</p>
+                    <h2>20% OFF</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SALON STORIES -->
+        <section id="stories">
+
+            <h2 class="title">Salon Stories</h2>
+
+            <div class="story">
+
+                <p>
+                    Luxury Salon has been providing premium beauty
+                    services with professional expertise and customer
+                    satisfaction for over 10 years.
+                </p>
+
+                <br>
+
+                <p>
+                    Our experienced team specializes in haircuts,
+                    skincare, hairstyling, makeup, and beauty care
+                    using high-quality products and modern techniques.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+
+            <h2 class="title">Contact Us</h2>
+
+            <div class="contact-box">
+
+                <p><strong>Location:</strong> Main City Road, Karachi</p>
+
+                <br>
+
+                <p><strong>Phone:</strong> +92 300 1234567</p>
+
+                <br>
+
+                <p><strong>WhatsApp:</strong> +92 300 1234567</p>
+
+                <br>
+
+                <p><strong>Opening Hours:</strong></p>
+
+                <p>Monday - Saturday : 10:00 AM - 9:00 PM</p>
+                <p>Sunday : Closed</p>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 Luxury Salon@gmail.com Website</p>
+        </footer>
+
+        <script>
+
+            // Appointment Form
+            document.getElementById("appointmentForm")
+                .addEventListener("submit", function (e) {
+
+                    e.preventDefault();
+
+                    alert("Your appointment request has been submitted!");
+
+                });
+
+        </script>
+
+    </body>
+
+</html>
